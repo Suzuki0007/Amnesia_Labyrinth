@@ -17,9 +17,9 @@ void InitCore()
 	for (i = 0; i < CORE_MAX; i++) {
 		core[i].x = 864;	// 初期位置X
 		core[i].y = 888;	// 初期位置Y
-		core[i].w = 128;	// 幅
-		core[i].h = 150;	// 高さ
-		core[i].r = 164;	// 半径（円の半径）
+		core[i].w = 1;	// 幅
+		core[i].h = 1;	// 高さ
+		core[i].r = 1;	// 半径（円の半径）
 		core[i].HP = 2;	// ヒットポイント
 		core[i].use = 1;	// 使用中
 		core[i].gauge = 0;	// ゲージ（同時アクションゲージ）
